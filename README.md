@@ -22,7 +22,7 @@ The included `trained_models.pkl` restores the fitted preprocessor, five classif
 
 On the 20,000-transaction holdout, Random Forest caught 23 of 23 fraud cases with one false alert. Across 920,776 transactions from later simulated hours, it caught 440 of 460 with two false alerts.
 
-See the [final project report](Final-Report.docx) and [project tracker](PROJECT_TASKS.md) for the complete results, limitations, and demonstration cases.
+See the [workflow diagrams](Flowcharts/) for the training and transaction-review process.
 
 ## Tests
 
