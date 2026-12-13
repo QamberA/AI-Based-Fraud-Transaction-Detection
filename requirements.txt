@@ -6,9 +6,9 @@ darkdetect==0.8.0
 fonttools==4.61.1
 joblib==1.5.3
 kiwisolver==1.4.9
-llvmlite==0.46.0
+llvmlite==0.46.0; python_version < '3.14'
 matplotlib==3.10.8
-numba==0.63.1
+numba==0.63.1; python_version < '3.14'
 numpy==2.3.5
 packaging==25.0
 pandas==2.3.3
@@ -19,7 +19,8 @@ pytz==2025.2
 scikit-learn==1.8.0
 scipy==1.16.3
 seaborn==0.13.2
-shap==0.50.0
+shap==0.50.0; python_version < '3.14'
+shap==0.54.1; python_version >= '3.14'
 six==1.17.0
 slicer==0.0.8
 threadpoolctl==3.6.0
