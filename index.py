@@ -1,5 +1,10 @@
-from ui_main import FraudDetectionApp
+def main():
+    """Launch the desktop application."""
+    from ui_main import FraudDetectionApp
 
-if __name__ == "__main__":
     app = FraudDetectionApp()
     app.mainloop()
+
+
+if __name__ == "__main__":
+    main()
